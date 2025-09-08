@@ -69,9 +69,9 @@ Unity’s green panel should now change to Connected ✅.
 ### Run the tests
 
 In a terminal from the repo root, run:
-
+```
 pytest -v -s
-
+```
 ### Expected output
 
 All tests should pass:
